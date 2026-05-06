@@ -12,7 +12,7 @@
         <methods>
           <include name="tearDown"/>
           <include name="setup"/>
-          <include name="verifyLoginDTT" invocation-numbers="1"/>
+          <include name="verifyLoginDTT"/>
         </methods>
       </class> <!-- testCases.TC003_LoginDDT -->
     </classes>
